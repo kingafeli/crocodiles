@@ -85,7 +85,12 @@ nav ul li
     margin-top: 5px;
     }
 
-
+nav a
+    {
+    border-bottom: none;
+    color: #f7f7f7; 
+    padding: 10px;
+    }     
 
 
 /* footer {
@@ -93,5 +98,5 @@ footer {
     text-align: center;
     margin: 4rem 0;
 } */
-} 
+
 
