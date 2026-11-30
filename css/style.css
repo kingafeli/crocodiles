@@ -3,7 +3,7 @@
 h1 {font-size: 7.594rem;
     line-height: 1.1;
     color: #AE821C;
-   /* margin: 5rem 0 1rem 0;*/}
+   /* margin: 5rem 0 1rem 0;*/
    margin: 5rem 0 1rem 0;}
 
 h2 {font-size: 2.250rem;
@@ -14,8 +14,9 @@ header, section {
     max-width: 800px;
     margin: 0 auto;
 }
-/* header h2 {
 header h2 {
+/* header h2 {
+
     font-family: "Merriweather Sans", sans-serif;
     font-weight: 300;
     color: #333333;
@@ -27,7 +28,7 @@ header p
     {font-family: "Merriweather Sans", sans-serif;
     font-size: 1.5rem;
     font-weight: 300;
-  /*  color: #743B09;*/}
+  /*  color: #743B09;*/
     color: #743B09;}
 
 p, blockquote {
@@ -99,4 +100,37 @@ footer {
     margin: 4rem 0;
 } */
 
+nav a:hover {
+    color: #fbd681;
+    transition: all 0.3s ease-in-out;
+}
 
+
+
+.light {
+    background: #fbd681;
+    padding: 3rem 0;
+} 
+
+
+.books ul {
+    padding-left: 0;
+    list-style-type: none;
+}
+
+.books li {
+    padding-bottom: 1rem;
+} 
+
+footer {
+   background: #333333;
+   color: #f7f7f7;
+   text-align: center;
+   padding: 3rem 0;
+} 
+footer a {
+    color: #fbd681;
+}
+footer a:hover {
+    color: #f7f7f7;
+}
